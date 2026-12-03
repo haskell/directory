@@ -5,6 +5,10 @@ AC_CONFIG_SRCDIR([System/Directory.hs])
 
 AC_CONFIG_HEADERS([HsDirectoryConfig.h])
 
+# Required to match the behavior in the unix library.
+# https://github.com/haskell/directory/issues/210
+AC_SYS_LARGEFILE
+
 # Autoconf chokes on spaces, but we may receive a path from Cabal containing
 # spaces.  In that case, we just ignore Cabal's suggestion.
 set_with_gcc() {
