@@ -1,6 +1,12 @@
 Changelog for the [`directory`][1] package
 ==========================================
 
+## 1.3.11.1 (Dec 2026)
+
+  * On i386, allocate `struct stat` with the correct size in
+    `removeDirectoryRecursive` and `removePathForcibly`.
+    ([#210](https://github.com/haskell/directory/issues/210))
+
 ## 1.3.11.0 (May 2026)
 
   * Cabal flag `os-string` was removed in favor of `impl(ghc >= 9.2)`.
